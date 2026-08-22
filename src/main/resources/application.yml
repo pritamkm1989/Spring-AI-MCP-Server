@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: Spring-AI-MCP-Server
+  datasource:
+    url: jdbc:postgresql://localhost:5422/springai
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  ai:
+    mcp:
+      server:
+        name: spring-ai-mcp-server
+        version: 1.0.0
+server:
+  port: 8090
